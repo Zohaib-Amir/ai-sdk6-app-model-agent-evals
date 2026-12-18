@@ -1,0 +1,14 @@
+{
+  "simulated": true,
+  "note": "SIMULATED: hand-written model turns, not output from a real model. The model keeps sending the same call for a table that does not exist ('invoice'). The script has one turn, so it repeats on every model call. The plain loop runs until the ai@6 default of 20 steps and ends with no text; the guarded loop's custom StopCondition halts on the first repeat.",
+  "failureMode": "the same bad call repeated",
+  "prompt": "Add a due date to the invoice table.",
+  "approval": "deny",
+  "turns": [
+    {
+      "toolCalls": [
+        { "toolName": "addField", "input": { "table": "invoice", "field": { "name": "dueDate", "type": "date" } } }
+      ]
+    }
+  ]
+}

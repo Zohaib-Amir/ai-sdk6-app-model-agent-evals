@@ -1,0 +1,20 @@
+{
+  "simulated": true,
+  "note": "SIMULATED: hand-written model turns, not output from a real model. The model calls addColumn, a tool that does not exist. ai@6 records a tool-error part and keeps looping, so the next turn uses the real addField tool.",
+  "failureMode": "hallucinated tool",
+  "prompt": "Add a due date to invoices.",
+  "approval": "deny",
+  "turns": [
+    {
+      "toolCalls": [
+        { "toolName": "addColumn", "input": { "table": "invoices", "column": "dueDate", "type": "date" } }
+      ]
+    },
+    {
+      "toolCalls": [
+        { "toolName": "addField", "input": { "table": "invoices", "field": { "name": "dueDate", "type": "date" } } }
+      ]
+    },
+    { "text": "Added a dueDate field to the invoices table." }
+  ]
+}

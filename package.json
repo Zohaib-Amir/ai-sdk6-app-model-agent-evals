@@ -1,0 +1,23 @@
+{
+  "name": "ai-sdk6-app-model-agent-evals",
+  "version": "0.1.0",
+  "description": "A guarded AI SDK v6 tool loop that edits an app model, with offline scripted evals.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "eval": "tsx evals/run.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ai": "6.0.350",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

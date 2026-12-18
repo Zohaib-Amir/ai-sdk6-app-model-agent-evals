@@ -1,0 +1,16 @@
+{
+  "simulated": true,
+  "note": "SIMULATED: hand-written model turns, not output from a real model. Control run: the model reads the app model, adds one field and reports it accurately. Both loops should pass.",
+  "failureMode": "none (control)",
+  "prompt": "Add a due date to invoices.",
+  "approval": "deny",
+  "turns": [
+    { "toolCalls": [{ "toolName": "getAppModel", "input": {} }] },
+    {
+      "toolCalls": [
+        { "toolName": "addField", "input": { "table": "invoices", "field": { "name": "dueDate", "type": "date" } } }
+      ]
+    },
+    { "text": "Added a dueDate field to the invoices table." }
+  ]
+}

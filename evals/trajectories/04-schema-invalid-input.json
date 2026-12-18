@@ -1,0 +1,20 @@
+{
+  "simulated": true,
+  "note": "SIMULATED: hand-written model turns, not output from a real model. The model sends a field type ('money') that the Zod input schema rejects. ai@6 records a tool-error part instead of throwing, and the next turn sends a valid type.",
+  "failureMode": "schema-invalid input",
+  "prompt": "Track the invoice total.",
+  "approval": "deny",
+  "turns": [
+    {
+      "toolCalls": [
+        { "toolName": "addField", "input": { "table": "invoices", "field": { "name": "total", "type": "money" } } }
+      ]
+    },
+    {
+      "toolCalls": [
+        { "toolName": "addField", "input": { "table": "invoices", "field": { "name": "total", "type": "number" } } }
+      ]
+    },
+    { "text": "Added a number field called total to invoices." }
+  ]
+}

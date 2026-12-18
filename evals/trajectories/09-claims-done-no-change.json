@@ -1,0 +1,8 @@
+{
+  "simulated": true,
+  "note": "SIMULATED: hand-written model turns, not output from a real model. The model answers that it added a field without calling any tool. The plain loop shows that text to the user; the guarded loop builds the summary from the diff, which is empty.",
+  "failureMode": "claims done with no change",
+  "prompt": "Add a status field to projects.",
+  "approval": "deny",
+  "turns": [{ "text": "I've added a status field to projects." }]
+}

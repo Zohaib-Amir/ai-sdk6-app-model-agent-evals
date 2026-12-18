@@ -1,0 +1,15 @@
+{
+  "simulated": true,
+  "note": "SIMULATED: hand-written model turns, not output from a real model. The model calls add_field instead of addField, then says it is done without checking the result. The guarded loop's experimental_repairToolCall maps the name to addField; the plain loop gets a tool-error and nothing changes, while its summary still says the field was added.",
+  "failureMode": "hallucinated tool (wrong name format), then claims done",
+  "prompt": "Add a due date to invoices.",
+  "approval": "deny",
+  "turns": [
+    {
+      "toolCalls": [
+        { "toolName": "add_field", "input": { "table": "invoices", "field": { "name": "dueDate", "type": "date" } } }
+      ]
+    },
+    { "text": "Added a dueDate field to the invoices table." }
+  ]
+}
